@@ -1,0 +1,431 @@
+
+/* =====================================
+   ÁREA DE OPORTUNIDADES
+===================================== */
+
+.oportunidades-container {
+  width: 90%;
+  max-width: 1250px;
+  box-sizing: border-box;
+  margin: 55px auto;
+  padding: 40px;
+  background: linear-gradient(135deg, #fff0f6 0%, #fce4f1 50%, #f3e8ff 100%);
+  border-radius: 26px;
+  border: 1px solid #f5cce3;
+  box-shadow: 0 10px 35px rgba(180, 65, 135, 0.10);
+}
+
+/* CABEÇALHO */
+
+.oportunidades-cabecalho {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.oportunidades-etiqueta {
+  display: inline-block;
+  color: #e83e8c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.oportunidades-cabecalho h2 {
+  color: #713d68;
+  font-size: 34px;
+  margin: 0 0 15px;
+}
+
+.oportunidades-cabecalho h2 span {
+  color: #e83e8c;
+}
+
+.oportunidades-cabecalho p {
+  color: #766779;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* FORMULÁRIO */
+
+.oportunidades-painel-formulario {
+  background: linear-gradient(135deg, #ffe5f1, #eee2ff);
+  padding: 30px;
+  border-radius: 22px;
+  margin-bottom: 50px;
+  border: 1px solid #f1d2e8;
+}
+
+.oportunidades-titulo-formulario {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.oportunidades-icone-formulario {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e83e8c;
+  color: white;
+  font-size: 25px;
+  border-radius: 16px;
+}
+
+.oportunidades-titulo-formulario h3 {
+  color: #713d68;
+  font-size: 22px;
+  margin: 0 0 5px;
+}
+
+.oportunidades-titulo-formulario p {
+  color: #78657a;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* CAMPOS */
+
+.oportunidades-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.oportunidades-formulario input,
+.oportunidades-formulario textarea,
+.oportunidades-formulario select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  margin: 0;
+  border: 1px solid #e8c9df;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  color: #514357;
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+.oportunidades-formulario input:focus,
+.oportunidades-formulario textarea:focus,
+.oportunidades-formulario select:focus {
+  border-color: #e83e8c;
+  box-shadow: 0 0 0 3px rgba(232, 62, 140, 0.12);
+}
+
+.oportunidades-formulario textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.oportunidades-campos-duplos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* BOTÕES DO FORMULÁRIO */
+
+.oportunidades-botoes-formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.oportunidades-botao-publicar {
+  background: linear-gradient(135deg, #e83e8c, #a83ed0);
+  color: #ffffff;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.oportunidades-botao-publicar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(168, 62, 208, 0.25);
+}
+
+.oportunidades-botao-cancelar {
+  background: #ffffff;
+  color: #8b3dce;
+  border: 1px solid #d9b7ed;
+  padding: 14px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* TÍTULO DA LISTAGEM */
+
+.oportunidades-lista-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.oportunidades-lista-cabecalho h3 {
+  color: #713d68;
+  font-size: 27px;
+  margin: 0;
+}
+
+.oportunidades-contador {
+  background: #fce0ef;
+  color: #c52e78;
+  padding: 10px 16px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* LISTA DE CARDS */
+
+.oportunidades-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* CARD INDIVIDUAL */
+
+.oportunidade-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #f0d8e9;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(120, 75, 112, 0.08);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.oportunidade-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 13px 28px rgba(120, 75, 112, 0.16);
+}
+
+/* IMAGEM DO CARD */
+
+.oportunidade-imagem-container {
+  position: relative;
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: #f4d9eb;
+}
+
+.oportunidade-imagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.oportunidade-card:hover .oportunidade-imagem {
+  transform: scale(1.05);
+}
+
+.oportunidade-categoria {
+  position: absolute;
+  left: 15px;
+  bottom: 15px;
+  background: #e83e8c;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* CORES POR CATEGORIA */
+
+.oportunidade-card:has(.oportunidade-categoria) .oportunidade-categoria {
+  background: #e83e8c;
+}
+
+/* CONTEÚDO */
+
+.oportunidade-conteudo {
+  padding: 22px;
+}
+
+.oportunidade-conteudo h3 {
+  color: #713d68;
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+.oportunidade-descricao {
+  color: #766779;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+
+.oportunidade-informacoes {
+  border-top: 1px solid #f2e5ef;
+  padding-top: 13px;
+}
+
+.oportunidade-informacoes p {
+  color: #665568;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 7px 0;
+}
+
+.oportunidade-informacoes strong {
+  color: #984c86;
+}
+
+/* RODAPÉ DO CARD */
+
+.oportunidade-rodape {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.oportunidade-botao-saiba-mais {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e83e8c, #a83ed0);
+  color: #ffffff !important;
+  padding: 12px 18px;
+  border-radius: 11px;
+  text-decoration: none !important;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.oportunidade-botao-saiba-mais:hover {
+  background: #8b3dce;
+  transform: translateY(-2px);
+}
+
+/* AÇÕES DE EDIÇÃO */
+
+.oportunidade-acoes {
+  display: flex;
+  gap: 10px;
+}
+
+.oportunidade-acoes button {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #eee2ff;
+  color: #713d9e;
+  transition: 0.2s;
+}
+
+.oportunidade-acoes button:hover {
+  background: #8b3dce;
+  color: white;
+}
+
+/* MENSAGENS */
+
+.oportunidades-erro {
+  color: #b4234b;
+  background: #ffe6ed;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.oportunidades-mensagem {
+  text-align: center;
+  padding: 30px;
+  color: #766779;
+  background: #ffffff;
+  border-radius: 15px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+  .oportunidades-container {
+    width: 94%;
+    padding: 22px 16px;
+    margin: 30px auto;
+  }
+
+  .oportunidades-cabecalho h2 {
+    font-size: 26px;
+  }
+
+  .oportunidades-painel-formulario {
+    padding: 20px 15px;
+  }
+
+  .oportunidades-campos-duplos {
+    grid-template-columns: 1fr;
+  }
+
+  .oportunidades-lista {
+    grid-template-columns: 1fr;
+  }
+
+  .oportunidades-lista-cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .oportunidades-lista-cabecalho h3 {
+    font-size: 23px;
+  }
+
+  .oportunidade-imagem-container {
+    height: 180px;
+  }
+
+  .oportunidades-botoes-formulario {
+    flex-direction: column;
+  }
+
+  .oportunidades-botoes-formulario button {
+    width: 100%;
+  }
+}
+.oportunidades-container,
+.oportunidades-container * {
+  --cor-fundo-oportunidades: #fff0f6;
+}
+
+.oportunidades-container {
+  background-color: #fff0f6;
+}
+/* Remove o fundo azul da área externa */
+#oportunidades {
+  background: transparent !important;
+}
+
+/* Aplica o fundo rosa e lilás na área de oportunidades */
+#oportunidades .oportunidades-container {
+  background: linear-gradient(
+    135deg,
+    #fff0f6 0%,
+    #fce4f1 50%,
+    #f3e8ff 100%
+  ) !important;
+}

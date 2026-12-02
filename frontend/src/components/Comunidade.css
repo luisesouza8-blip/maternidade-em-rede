@@ -1,0 +1,384 @@
+
+/* =====================================
+   COMUNIDADE MATERNIDADE EM REDE
+===================================== */
+
+.comunidade-container {
+  max-width: 1150px;
+  margin: 50px auto;
+  padding: 35px;
+  background: linear-gradient(145deg, #fff7fb, #f8f1ff);
+  border-radius: 25px;
+  box-shadow: 0 10px 35px rgba(172, 48, 133, 0.08);
+}
+
+/* CABEÇALHO */
+
+.comunidade-cabecalho {
+  margin-bottom: 32px;
+  padding: 28px;
+  background: linear-gradient(120deg, #ec168c, #a52ac1);
+  border-radius: 20px;
+  color: white;
+}
+
+.comunidade-cabecalho h2 {
+  color: white;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.comunidade-cabecalho p {
+  color: white;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* FORMULÁRIO */
+
+.comunidade-formulario {
+  background: #ffffff;
+  padding: 28px;
+  border: 1px solid #f5d6e9;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  box-shadow: 0 7px 24px rgba(172, 48, 133, 0.08);
+}
+
+.comunidade-formulario h3 {
+  color: #b51b83;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.comunidade-formulario input,
+.comunidade-formulario textarea,
+.comunidade-formulario select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ead4e8;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+  background: #fffaff;
+  color: #57445b;
+}
+
+.comunidade-formulario input:focus,
+.comunidade-formulario textarea:focus,
+.comunidade-formulario select:focus {
+  border-color: #e51b91;
+  box-shadow: 0 0 0 3px rgba(229, 27, 145, 0.12);
+}
+
+.comunidade-formulario textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* BOTÕES */
+
+.comunidade-container button {
+  background: linear-gradient(135deg, #ec168c, #bd27a5);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.comunidade-container button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #c80c75, #8e1ca9);
+  transform: translateY(-2px);
+}
+
+/* MENSAGENS */
+
+.comunidade-mensagem {
+  color: #287348;
+  background: #e9f9ef;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border-left: 4px solid #35a86a;
+}
+
+.comunidade-erro {
+  color: #a12e42;
+  background: #fff0f1;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+
+/* PUBLICAÇÕES */
+
+.comunidade-listagem > h3 {
+  color: #a52ac1;
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.comunidade-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.publicacao-card {
+  background: #ffffff;
+  border: 1px solid #f1d9ed;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 22px rgba(143, 57, 145, 0.08);
+  transition: 0.25s;
+}
+
+.publicacao-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(172, 48, 133, 0.14);
+}
+
+.publicacao-card h3 {
+  color: #9d258f;
+  font-size: 21px;
+  margin: 15px 0;
+}
+
+/* CATEGORIAS */
+
+.publicacao-categoria {
+  display: inline-block;
+  background: #ffe1f1;
+  color: #c0167c;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* CONTEÚDO */
+
+.publicacao-conteudo {
+  color: #62546a;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* AUTORA E DATA */
+
+.publicacao-rodape {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid #f2e3f0;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+
+.publicacao-rodape strong {
+  color: #b51b83;
+  font-size: 13px;
+}
+
+.publicacao-rodape small {
+  color: #99899e;
+  font-size: 12px;
+}
+
+/* COMENTÁRIOS */
+
+.comentarios-container {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #f0dced;
+}
+
+.comentarios-container h4 {
+  color: #96318e;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.comentarios-vazio {
+  color: #987b95;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.comentarios-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.comentario-card {
+  background: #fff7fc;
+  border: 1px solid #f0d9ed;
+  border-radius: 13px;
+  padding: 14px 15px;
+}
+
+.comentario-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.comentario-cabecalho strong {
+  color: #96318e;
+  font-size: 13px;
+}
+
+.comentario-card p {
+  color: #59465e;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 7px;
+  overflow-wrap: anywhere;
+}
+
+.comentario-card small {
+  color: #a18b9f;
+  font-size: 11px;
+}
+
+.comentario-excluir {
+  background: transparent !important;
+  color: #d33c76 !important;
+  font-size: 12px;
+  padding: 4px 7px !important;
+}
+
+.comentario-excluir:hover {
+  color: #a51c53 !important;
+  text-decoration: underline;
+}
+
+/* FORMULÁRIO DE COMENTÁRIO */
+
+.comentario-formulario {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.comentario-formulario input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ead5e9;
+  border-radius: 12px;
+  padding: 11px 13px;
+  outline: none;
+  font-size: 13px;
+  background: #fff;
+}
+
+.comentario-formulario input:focus {
+  border-color: #df319c;
+  box-shadow: 0 0 0 3px rgba(223, 49, 156, 0.12);
+}
+
+.comentario-formulario button {
+  border-radius: 12px;
+  background: #a52ac1;
+  padding: 10px 17px;
+}
+
+.comentario-formulario button:hover:not(:disabled) {
+  background: #81209b;
+}
+
+.comentario-formulario button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* CURTIDAS */
+
+.curtidas-container {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.curtida-botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px !important;
+  border: 1px solid #f1cce3 !important;
+  border-radius: 25px !important;
+  background: #fff1f8 !important;
+  color: #bd247f !important;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.curtida-botao span {
+  font-size: 21px;
+  line-height: 1;
+}
+
+.curtida-botao:hover:not(:disabled) {
+  background: #ffe0ef !important;
+  transform: scale(1.04);
+}
+
+.curtida-botao.curtida-ativa {
+  background: #ffe0ed !important;
+  border-color: #e99abb !important;
+  color: #c51d65 !important;
+}
+
+.curtida-botao:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+  .comunidade-container {
+    padding: 18px;
+    margin: 25px 10px;
+  }
+
+  .comunidade-cabecalho {
+    padding: 22px;
+  }
+
+  .comunidade-cabecalho h2 {
+    font-size: 23px;
+  }
+
+  .comunidade-lista {
+    grid-template-columns: 1fr;
+  }
+
+  .comunidade-formulario {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comentario-formulario {
+    flex-direction: column;
+  }
+
+  .comentario-formulario button {
+    width: 100%;
+  }
+}

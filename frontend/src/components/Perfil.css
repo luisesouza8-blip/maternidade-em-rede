@@ -1,0 +1,155 @@
+
+.perfil-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(65, 35, 65, 0.48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.perfil-conteudo {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 38px;
+  border-radius: 25px;
+  border: 1px solid #f3cde2;
+  background: linear-gradient(145deg, #fff8fc, #f7efff);
+  box-shadow: 0 15px 45px rgba(100, 45, 100, 0.2);
+}
+
+.perfil-fechar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  border: none;
+  background: transparent;
+  color: #99528a;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.perfil-etiqueta {
+  color: #c05291;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.perfil-conteudo h2 {
+  color: #773b75;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.perfil-introducao {
+  color: #765f76;
+  margin-bottom: 25px;
+}
+
+.perfil-conteudo form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.perfil-conteudo label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #70466f;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.perfil-conteudo input,
+.perfil-conteudo select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #e8c9df;
+  border-radius: 12px;
+  background: #fff;
+  color: #49384b;
+  font: inherit;
+  outline: none;
+}
+
+.perfil-conteudo input:focus,
+.perfil-conteudo select:focus {
+  border-color: #c45a9b;
+  box-shadow: 0 0 0 3px rgba(196, 90, 155, 0.12);
+}
+
+.perfil-aviso {
+  margin: -5px 0 0;
+  color: #806b80;
+  font-size: 12px;
+}
+
+.perfil-mensagem {
+  color: #28794d;
+  background: #eaf8ef;
+  padding: 11px;
+  border-radius: 10px;
+}
+
+.perfil-erro {
+  color: #a52f4b;
+  background: #fff0f2;
+  padding: 11px;
+  border-radius: 10px;
+}
+
+.perfil-acoes {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.perfil-botao-cancelar,
+.perfil-botao-salvar {
+  border: none;
+  border-radius: 25px;
+  padding: 13px 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.perfil-botao-cancelar {
+  background: #f0e2f0;
+  color: #70466f;
+}
+
+.perfil-botao-salvar {
+  background: linear-gradient(135deg, #d84f9a, #9861c9);
+  color: white;
+}
+
+.perfil-botao-salvar:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .perfil-conteudo {
+    padding: 30px 20px;
+  }
+
+  .perfil-acoes {
+    flex-direction: column-reverse;
+  }
+
+  .perfil-acoes button {
+    width: 100%;
+  }
+}

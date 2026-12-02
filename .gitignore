@@ -1,0 +1,29 @@
+
+Get-Content backend/.gitignore
+# Java / Maven
+**/target/
+**/*.class
+
+# React / Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# VS Code e sistema
+.vscode/
+.DS_Store
+Thumbs.db
+# Proteção adicional do frontend
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+
+# Proteção do backend
+**/application.properties
+**/token.txt
+**/target/
+
+# Arquivos locais
+**/*.log
