@@ -12,6 +12,7 @@ import Perfil from "./components/Perfil";
 import { fazerLogout } from "./services/auth";
 
 function App() {
+    const [menuAberto, setMenuAberto] = useState(false);
   const [usuaria, setUsuaria] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem("usuaria")) || null;
@@ -24,16 +25,17 @@ function App() {
   const [mostrarCadastro, setMostrarCadastro] = useState(false);
   const [mostrarPerfil, setMostrarPerfil] = useState(false);
   const [paginaAtual, setPaginaAtual] = useState("inicio");
+function navegar(pagina) {
+  setPaginaAtual(pagina);
+  setMostrarPerfil(false);
+  setMenuAberto(false);
 
-  function navegar(pagina) {
-    setPaginaAtual(pagina);
-    setMostrarPerfil(false);
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
 
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
-  }
 
   function aoEntrar(dadosUsuaria) {
     setUsuaria(dadosUsuaria);
@@ -84,104 +86,109 @@ function App() {
   return (
     <div className="app">
 
-      {/* CABEÇALHO */}
-      <header className="topo">
-        <a
-          href="#inicio"
-          className="marca"
-          onClick={(evento) => {
-            evento.preventDefault();
-            navegar("inicio");
-          }}
+{/* CABEÇALHO */}
+<header className="topo">
+  <a
+    href="#inicio"
+    className="marca"
+    onClick={(evento) => {
+      evento.preventDefault();
+      navegar("inicio");
+    }}
+  >
+  </a>
+
+  <button
+    type="button"
+    className="menu-mobile"
+    onClick={() => setMenuAberto(!menuAberto)}
+    aria-label="Abrir ou fechar menu"
+    aria-expanded={menuAberto}
+  >
+    {menuAberto ? "×" : "☰"}
+  </button>
+
+  <nav className={menuAberto ? "menu-aberto" : ""}>
+    <a
+      href="#inicio"
+      onClick={(e) => {
+        e.preventDefault();
+        navegar("inicio");
+      }}
+    >
+      Início
+    </a>
+
+    <a
+      href="#comunidade"
+      onClick={(e) => {
+        e.preventDefault();
+        irParaArea("comunidade");
+      }}
+    >
+      Comunidade
+    </a>
+
+    <a
+      href="#oportunidades"
+      onClick={(e) => {
+        e.preventDefault();
+        irParaArea("oportunidades");
+      }}
+    >
+      Oportunidades
+    </a>
+
+    <a
+      href="#capacitacao"
+      onClick={(e) => {
+        e.preventDefault();
+        irParaArea("capacitacao");
+      }}
+    >
+      Capacitação
+    </a>
+
+    <a
+      href="#sobre"
+      onClick={(e) => {
+        e.preventDefault();
+        navegar("sobre");
+      }}
+    >
+      Sobre nós
+    </a>
+  </nav>
+
+  <div className="area-login">
+    {usuaria ? (
+      <>
+        <span>Olá, {usuaria.nome}!</span>
+
+        <button
+          type="button"
+          onClick={() => setMostrarPerfil(true)}
         >
-          <img
-            src="/logo.png"
-            alt="Maternidade em Rede"
-            className="logo-principal"
-          />
-        </a>
+          Meu perfil
+        </button>
 
-        <nav>
-          <a
-            href="#inicio"
-            onClick={(e) => {
-              e.preventDefault();
-              navegar("inicio");
-            }}
-          >
-            Início
-          </a>
+        <button type="button" onClick={sair}>
+          Sair
+        </button>
+      </>
+    ) : (
+      <>
+        <button type="button" onClick={abrirLogin}>
+          Entrar
+        </button>
 
-          <a
-            href="#comunidade"
-            onClick={(e) => {
-              e.preventDefault();
-              irParaArea("comunidade");
-            }}
-          >
-            Comunidade
-          </a>
-
-          <a
-            href="#oportunidades"
-            onClick={(e) => {
-              e.preventDefault();
-              irParaArea("oportunidades");
-            }}
-          >
-            Oportunidades
-          </a>
-
-          <a
-            href="#capacitacao"
-            onClick={(e) => {
-              e.preventDefault();
-              irParaArea("capacitacao");
-            }}
-          >
-            Capacitação
-          </a>
-
-          <a
-            href="#sobre"
-            onClick={(e) => {
-              e.preventDefault();
-              navegar("sobre");
-            }}
-          >
-            Sobre nós
-          </a>
-        </nav>
-
-        <div className="area-login">
-          {usuaria ? (
-            <>
-              <span>Olá, {usuaria.nome}!</span>
-
-              <button
-                type="button"
-                onClick={() => setMostrarPerfil(true)}
-              >
-                Meu perfil
-              </button>
-
-              <button type="button" onClick={sair}>
-                Sair
-              </button>
-            </>
-          ) : (
-            <>
-              <button type="button" onClick={abrirLogin}>
-                Entrar
-              </button>
-
-              <button type="button" onClick={abrirCadastro}>
-                Criar conta
-              </button>
-            </>
-          )}
-        </div>
-      </header>
+        <button type="button" onClick={abrirCadastro}>
+          Criar conta
+        </button>
+      </>
+    )}
+  </div>
+</header>
 
       {/* PERFIL */}
       {usuaria && mostrarPerfil && (

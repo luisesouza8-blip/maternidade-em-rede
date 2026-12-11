@@ -1907,3 +1907,71 @@ main {
     padding: 9px 14px;
   }
 }
+
+/* MENU MOBILE - MATERNIDADE EM REDE */
+
+.menu-mobile {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .topo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+  }
+
+  .marca {
+    max-width: calc(100% - 60px);
+  }
+
+  .logo-principal {
+    max-width: 210px;
+    height: auto;
+  }
+
+  .menu-mobile {
+    display: block;
+    order: 2;
+    border: none;
+    border-radius: 10px;
+    padding: 9px 13px;
+    background: #f8e3ef;
+    color: #784b70;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  .area-login {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .topo nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px;
+    background: #fff0f6;
+    border-radius: 15px;
+  }
+
+  .topo nav.menu-aberto {
+    display: flex;
+  }
+
+  .topo nav a {
+    padding: 13px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #f2dce8;
+  }
+}
