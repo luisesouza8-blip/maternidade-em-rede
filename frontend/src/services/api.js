@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:8080/api",
+  baseURL: "https://maternidade-em-rede.onrender.com/api",
 });
 
 api.interceptors.request.use((config) => {
