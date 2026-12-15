@@ -1,3 +1,4 @@
+
 package br.com.maternidadeemrede.service;
 
 import io.jsonwebtoken.Jwts;
@@ -11,18 +12,22 @@ import java.util.Date;
 @Service
 public class JwtService {
 
-    private static final String SECRET_KEY =
-            "bWF0ZXJuaWRhZGVlbXJlZGUyMDI2c2VjcmV0a2V5MTIzNDU2Nzg5MDEyMzQ1Njc4OTA=";
-
     private final SecretKey key;
 
     public JwtService() {
-        byte[] keyBytes = Decoders.BASE64.decode(SECRET_KEY);
+        String secret = System.getenv("JWT_SECRET");
+
+        if (secret == null || secret.isBlank()) {
+            throw new IllegalStateException(
+                "A variável JWT_SECRET não foi configurada."
+            );
+        }
+
+        byte[] keyBytes = Decoders.BASE64.decode(secret);
         this.key = Keys.hmacShaKeyFor(keyBytes);
     }
 
     public String gerarToken(String email) {
-
         long tempoAtual = System.currentTimeMillis();
 
         return Jwts.builder()
