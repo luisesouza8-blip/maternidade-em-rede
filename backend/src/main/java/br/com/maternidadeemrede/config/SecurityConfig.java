@@ -77,6 +77,9 @@ public class SecurityConfig {
         http
             .cors(cors -> {})
             .csrf(AbstractHttpConfigurer::disable)
+             .httpBasic(AbstractHttpConfigurer::disable)
+    .formLogin(AbstractHttpConfigurer::disable)
+    .logout(AbstractHttpConfigurer::disable)
 
             .exceptionHandling(exception -> exception
     .authenticationEntryPoint(
